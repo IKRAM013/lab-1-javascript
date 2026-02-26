@@ -1,0 +1,112 @@
+<html>
+    <head>
+        <title>LAB 1 IKRAMULLAH</title>
+    </head>
+
+    <body>
+        
+
+        <script>
+   //task 1         
+const ayeshaname="AYESHA";
+let ahmedage= 25;
+ahmedage=26;
+console.log(ayeshaname)
+console.log(ahmedage)
+
+//task 2
+const myname="IKRAMULLAH";
+let marks=50;
+marks=60;
+console.log(myname)
+console.log(marks)
+
+//task 3
+function CalculateArea(lenght,width){
+    return length*width;
+}
+const calculateAreaArrow=(length,width)=> length*width;
+
+const gardenArea=(calculateAreaArrow(10,5));
+const message=`AHMED GARDEN HAS AREA OF ${gardenArea} SQUARE METER.`;
+console.log(message)
+//task 4
+
+const greet = (name) =>  `Hello, ${name}!Welcome back.`;
+console.log(greet("IKRAM"));
+//task 5
+const ayeshaprofile={
+
+name:"AYESHA",
+age:28,
+city:"LAHORE",
+    
+};
+const {name,city}=ayeshaprofile;
+console.log(name)
+console.log(city)
+
+const ayeshafoods=["BIRYANI","SAMOSA"];
+const allfoods=[...ayeshafoods, "KARACHI"];
+console.log(ayeshafoods)
+console.log(allfoods)
+
+//task 6
+const ahmed={
+
+id:2502072,
+grade:'A',
+name:"IKRAM",
+    
+};
+
+const tasks=["Asignments","Quiz"];
+const alltasks=[...tasks, "Viva"];
+console.log(tasks)
+console.log(alltasks)
+//task 7
+const products =["Laptop","Mouse","keyboard"];
+
+const productlistitems= products.map( product=>`<li>${products}</li>`);
+console.log(productlistitems);
+//task 8
+const numbers =[10,20,30];
+const doublenum=numbers.map(num=>num*2);
+
+console.log(doublenum);
+const users=[
+{name:"Ahmed, age:25"},
+{name:"Ayesha", age:32},
+{name:"Bilal", age:40},
+{name:"Fatima",age:28}
+
+
+
+];
+const olderusers = users.filter(user=>user.age>30);
+console.log(olderusers);
+const fruits=[
+{name:"apple",length:5},
+{name:"banana",length:6},
+{name:"kiwi",length:4},
+{name:"grape",length:5}
+];
+const  fourletters= fruits.filter(fruits=>fruits.length>4);
+console.log(fourletters);
+const fetchposts=async()=>{
+
+    const responce= await fetch ('https://jsonplaceholder.typicode.com/posts');
+    const posts =await responce.json();
+    console.log("HERE ARE FETCHED POSTS:",posts);
+};
+fetchposts();
+const fetchuser=async()=>{
+
+    const responce= await fetch ('https://jsonplaceholder.typicode.com/users/1');
+    const User =await responce.json();
+    console.log("HERE IS FETCHED USER:",User);
+};
+fetchuser();
+       </script>
+    </body>
+</html>
